@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Digits come from a second font: the pixel font's 5 looks like an 8, which matters for prices and prizes */
+@font-face { font-family: "Digits"; src: url("../node_modules/@fontsource/russo-one/files/russo-one-latin-400-normal.woff2") format("woff2"); unicode-range: U+0030-0039; font-display: swap; }
+
+body { @apply bg-[#12052b] text-slate-100 antialiased; }
+.pixel { font-family: "Digits", "Pixelify Sans", ui-monospace, monospace; letter-spacing: 0.01em; text-transform: uppercase; }
+h1, h2 { @apply pixel; }
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 bg-[#d90429] px-6 py-2.5 text-sm font-bold uppercase tracking-wider text-white shadow-[4px_4px_0_#d600e8] transition hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#d600e8] disabled:pointer-events-none disabled:opacity-50; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 border-2 border-fuchsia-400/60 px-5 py-2 text-sm font-bold uppercase tracking-wider transition hover:bg-fuchsia-500/20 disabled:opacity-50; }
+  .btn-sm { @apply !px-3.5 !py-1.5 !text-xs; }
+  .card { @apply border border-fuchsia-400/20 bg-[#1b0a3d]/90 p-6; }
+  .field { @apply mt-1 w-full border border-fuchsia-300/25 bg-[#12052b] px-4 py-2.5 text-slate-100 outline-none focus:border-fuchsia-400; }
+  .chip { @apply border border-fuchsia-300/30 px-4 py-1.5 text-sm transition hover:bg-fuchsia-500/15; }
+  .gradient-text { @apply bg-gradient-to-r from-[#ff1f3d] via-[#d600e8] to-[#8b5cff] bg-clip-text text-transparent; }
+  .kicker { @apply text-sm font-extrabold uppercase tracking-[0.35em] text-violet-400; }
+}
+
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+@keyframes eq { 50% { transform: scaleY(0.4); } }
+@keyframes fall { to { transform: translateY(340px) rotate(540deg); opacity: 0; } }
+@keyframes drift { 50% { transform: translateX(-60px); } }
+.marquee { animation: marquee 30s linear infinite; }
+.rise { animation: rise 0.7s ease both; }
+.eq { animation: eq 1.1s ease-in-out infinite; transform-origin: bottom; transform-box: fill-box; }
+.confetti { position: absolute; top: -10px; width: 8px; height: 14px; animation: fall 2.4s ease-in forwards; }
+.drift { animation: drift 12s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; scroll-behavior: auto !important; } .confetti { display: none; } }
+@media print {
+  body { background: white !important; color: black; }
+  header, footer, .no-print, .bg-fx { display: none !important; }
+}
+
+body { background-image: radial-gradient(circle at 10% 0%, #4a0d7a 0, transparent 35%), radial-gradient(circle at 95% 25%, #7a0b52 0, transparent 30%), radial-gradient(circle at 30% 85%, #14307a 0, transparent 35%); }
+
+.link { color: #f0abfc; }
+.title-xl { font-size: calc(clamp(2.4rem, 5.5vw, 4.2rem) * var(--scale, 1)); line-height: 1.02; overflow-wrap: anywhere; }
+.display { font-family: var(--font, "Digits", "Pixelify Sans"), sans-serif; font-weight: var(--weight, 700); text-transform: uppercase; }
+.sticker { background: var(--sticker, #fde047); color: var(--on-sticker, #000); }
+.frame { border: var(--border, 2px) solid var(--line, #fff); border-radius: var(--card-radius, 0); box-shadow: var(--shadow, none); }
+
+/* One look per event category: font, colours, shapes and background */
+[data-theme="standup"] { --font: "Bangers"; --weight: 400; --scale: 1.2; --bg: #ffd60a; --surface: #fffbe6; --ink: #17120a; --accent: #d11a34; --on-accent: #fff; --accent2: #1a3fb0; --line: #17120a; --border: 3px; --radius: 16px; --card-radius: 22px; --shadow: 6px 6px 0 #17120a; --sticker: #17120a; --on-sticker: #ffd60a; --title-shadow: 3px 3px 0 #fff; --pattern: radial-gradient(rgba(0,0,0,.13) 2px, transparent 2.5px) 0 0 / 18px 18px; }
+[data-theme="music"] { --font: "Tilt Neon"; --weight: 400; --scale: 1.15; --bg: #17032f; --surface: #270950; --ink: #fdf4ff; --accent: #e0187d; --on-accent: #fff; --accent2: #3ef2ff; --line: #ff2e97; --border: 2px; --radius: 999px; --card-radius: 30px; --shadow: 0 0 24px rgba(255,46,151,.5); --sticker: #3ef2ff; --on-sticker: #17032f; --title-shadow: 0 0 8px #ff2e97, 0 0 28px #ff2e97; --pattern: radial-gradient(circle at 85% 0%, rgba(62,242,255,.2), transparent 45%), radial-gradient(circle at 0% 70%, rgba(255,46,151,.25), transparent 50%); }
+[data-theme="hackathon"] { --font: "Orbitron"; --weight: 800; --scale: .78; --bg: #050c1f; --surface: #0c1a3a; --ink: #e6f1ff; --accent: #00e0ff; --on-accent: #03111f; --accent2: #b9a3ff; --line: #2563eb; --border: 1px; --radius: 0px; --card-radius: 0px; --shadow: 0 0 18px rgba(0,224,255,.25); --sticker: #7c3aed; --on-sticker: #fff; --title-shadow: 3px 0 0 rgba(124,58,237,.9); --clip: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px); --pattern: linear-gradient(rgba(0,224,255,.08) 1px, transparent 1px) 0 0 / 34px 34px, linear-gradient(90deg, rgba(0,224,255,.08) 1px, transparent 1px) 0 0 / 34px 34px; }
+[data-theme="coding"] { --font: "VT323"; --weight: 400; --scale: 1.35; --bg: #020502; --surface: #071207; --ink: #d9ffdc; --accent: #39ff14; --on-accent: #021002; --accent2: #ffb000; --line: #2a8a2a; --border: 1px; --radius: 3px; --card-radius: 6px; --shadow: 0 0 14px rgba(57,255,20,.25); --sticker: #ffb000; --on-sticker: #170f00; --title-shadow: 0 0 10px rgba(57,255,20,.8); --pattern: repeating-linear-gradient(0deg, rgba(57,255,20,.07) 0 1px, transparent 1px 4px); }
+[data-theme="marathon"] { --font: "Anton"; --weight: 400; --bg: #3a1200; --surface: #521c04; --ink: #fff3e6; --accent: #ff6a00; --on-accent: #1c0800; --accent2: #ffd166; --line: #ff8a3d; }
+[data-theme="cultural"] { --font: "Yatra One"; --weight: 400; --bg: #4a0630; --surface: #640b42; --ink: #fff0f7; --accent: #ffc400; --on-accent: #33001f; --accent2: #5ff0e0; --line: #ff4fa3; --radius: 14px; --card-radius: 20px; }
+[data-theme="gaming"] { --font: "Russo One"; --weight: 400; --scale: .9; --bg: #12003b; --surface: #200a5c; --ink: #f1eaff; --accent: #00f5ff; --on-accent: #0a0026; --accent2: #ff5ca8; --line: #7c3aed; }
+[data-theme="conference"] { --font: "Space Grotesk"; --bg: #04183f; --surface: #0a2760; --ink: #eef5ff; --accent: #5eb0ff; --on-accent: #001133; --accent2: #7df9ff; --line: #2f6fd6; --radius: 8px; --card-radius: 12px; }
+[data-theme="wedding"] { --font: "Great Vibes"; --weight: 400; --scale: 1.25; --bg: #3d0620; --surface: #570c30; --ink: #fff1f4; --accent: #f4c27a; --on-accent: #3d0620; --accent2: #ffb3c1; --line: #f4c27a; --radius: 999px; --card-radius: 24px; }
+[data-theme="meetup"] { --font: "Fredoka"; --bg: #04302b; --surface: #07463f; --ink: #eafff9; --accent: #5eead4; --on-accent: #022420; --accent2: #f0f3bd; --line: #14b8a6; --radius: 14px; --card-radius: 18px; }
+
+.theme-bg { background-color: var(--bg); background-image: none; background: var(--pattern, none), var(--bg); }
+.themed { color: var(--ink); }
+.themed h1, .themed h2, .themed h3 { font-family: var(--font), sans-serif; font-weight: var(--weight, 700); text-transform: uppercase; letter-spacing: .01em; }
+[data-theme="wedding"] h1, [data-theme="wedding"] h2, [data-theme="wedding"] h3 { text-transform: none; }
+.themed h1 { text-shadow: var(--title-shadow, none); }
+.themed .kicker { color: var(--accent2); }
+.themed .link { color: var(--accent2); }
+.themed .card { background: var(--surface); color: var(--ink); border: var(--border, 1px) solid var(--line); border-radius: var(--card-radius, 0); box-shadow: var(--shadow, none); }
+.themed .btn { background: var(--accent); color: var(--on-accent); border: var(--border, 0px) solid var(--line); border-radius: var(--radius, 0); box-shadow: var(--shadow, none); clip-path: var(--clip, none); }
+.themed .btn-ghost { color: var(--ink); border-color: var(--ink); border-radius: var(--radius, 0); }
+.themed .btn-ghost:hover, .themed .tab:hover { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+.themed .field { background: var(--surface); color: var(--ink); border: 2px solid var(--line); border-radius: min(var(--radius, 0px), 12px); }
+.themed .count { background: var(--surface); color: var(--ink); border: var(--border, 1px) solid var(--line); border-radius: min(var(--card-radius, 0px), 16px); }
+.themed .tab { border: 2px solid var(--line); border-radius: var(--radius, 0); }
+.themed .tab[aria-selected="true"] { background: var(--accent); color: var(--on-accent); }
+.themed .boxed { border: 2px dashed var(--line); border-radius: min(var(--card-radius, 0px), 16px); }
+.themed [role="status"] { color: var(--ink); border-left: 5px solid var(--accent); padding-left: .6rem; font-weight: 600; }
+.themed .datestrip { color: var(--ink); border-top: 2px solid var(--line); }
+.themed .rule { background: var(--accent); }
+
+@keyframes bob { 50% { transform: translateY(-12px); } }
+.bob { animation: bob 5s ease-in-out infinite; }
+
+.themed .notice { background: var(--surface); color: var(--ink); border-color: var(--line); }
+[data-theme="coding"] .sticker { font-size: 1.6rem; }
+[data-theme="coding"] .datestrip span { font-size: 1.5rem; }
+[data-theme="wedding"] .display { text-transform: none; }

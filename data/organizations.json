@@ -1,0 +1,26 @@
+[
+ {
+  "name": "City Events Collective",
+  "type": "City",
+  "city": "Prayagraj",
+  "about": "Concerts and festivals for the whole city."
+ },
+ {
+  "name": "Riverside College",
+  "type": "College",
+  "city": "Prayagraj",
+  "about": "Hackathons, seminars and campus activities."
+ },
+ {
+  "name": "Tarang Fest Committee",
+  "type": "College Fest",
+  "city": "Prayagraj",
+  "about": "The annual student fest: comedy, culture and more."
+ },
+ {
+  "name": "Campus Makers Club",
+  "type": "Club",
+  "city": "Prayagraj",
+  "about": "Student coders who practise, compete and learn."
+ }
+]

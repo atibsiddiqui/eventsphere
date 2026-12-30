@@ -1,0 +1,348 @@
+[
+ {
+  "slug": "laugh-riot",
+  "title": "Laugh Riot",
+  "category": "Stand-up",
+  "tagline": "One mic. Big laughs.",
+  "description": "A stand-up night with a student open mic, a headline set and sketch comedy.",
+  "venue": "College Auditorium",
+  "city": "Prayagraj",
+  "organization": "Tarang Fest Committee",
+  "starts_at": "2027-02-06T18:00:00+05:30",
+  "ends_at": "2027-02-06T21:00:00+05:30",
+  "fee": 249,
+  "capacity": 350,
+  "is_featured": false,
+  "prizes": [
+   {
+    "place": "Open mic winner",
+    "amount": 15000
+   },
+   {
+    "place": "Runner up",
+    "amount": 7000
+   },
+   {
+    "place": "Audience choice",
+    "amount": 3000
+   }
+  ],
+  "rules": [
+   "Open mic sets are limited to 5 minutes.",
+   "No hate speech or targeting of audience members.",
+   "Do not record performances without permission.",
+   "Judges' decisions are final."
+  ],
+  "instructions": [
+   "Keep your phone on silent.",
+   "Recommended for ages 16 and above."
+  ],
+  "team": [
+   {
+    "name": "Zoya Ahmed",
+    "role": "Show producer"
+   },
+   {
+    "name": "Dev Malhotra",
+    "role": "Host"
+   },
+   {
+    "name": "Tanya Roy",
+    "role": "Stage manager"
+   }
+  ],
+  "lineup": [
+   {
+    "name": "Host Dev"
+   },
+   {
+    "name": "Open Mic Stars"
+   },
+   {
+    "name": "Headliner Rohan"
+   },
+   {
+    "name": "Sketch Duo"
+   }
+  ],
+  "agenda": [
+   {
+    "time": "6:00 PM",
+    "title": "Doors open"
+   },
+   {
+    "time": "6:30 PM",
+    "title": "Open mic"
+   },
+   {
+    "time": "7:45 PM",
+    "title": "Headline set"
+   },
+   {
+    "time": "8:30 PM",
+    "title": "Prizes"
+   }
+  ]
+ },
+ {
+  "slug": "neon-nights",
+  "title": "Neon Nights",
+  "category": "Music",
+  "tagline": "Two stages. One electric night.",
+  "description": "A battle of bands, headline DJ sets and a light show under the open sky.",
+  "venue": "Riverside Grounds",
+  "city": "Prayagraj",
+  "organization": "City Events Collective",
+  "starts_at": "2027-02-20T17:00:00+05:30",
+  "ends_at": "2027-02-20T22:30:00+05:30",
+  "fee": 499,
+  "capacity": 2000,
+  "is_featured": true,
+  "prizes": [
+   {
+    "place": "Winning band",
+    "amount": 50000
+   },
+   {
+    "place": "Runner up",
+    "amount": 25000
+   },
+   {
+    "place": "Best vocalist",
+    "amount": 10000
+   }
+  ],
+  "rules": [
+   "Bands get 12 minutes including sound check.",
+   "Only original or properly licensed music.",
+   "Judges' decisions are final.",
+   "Any form of harassment means removal without refund."
+  ],
+  "instructions": [
+   "Carry a photo ID and your ticket QR.",
+   "No outside food, drinks or sharp objects."
+  ],
+  "team": [
+   {
+    "name": "Aarav Mishra",
+    "role": "Fest convener"
+   },
+   {
+    "name": "Ira Khan",
+    "role": "Stage head"
+   },
+   {
+    "name": "Kabir Sen",
+    "role": "Sponsorship lead"
+   },
+   {
+    "name": "Meher Das",
+    "role": "Volunteer head"
+   }
+  ],
+  "lineup": [
+   {
+    "name": "The Night Owls"
+   },
+   {
+    "name": "DJ Ira"
+   },
+   {
+    "name": "Kabir Live"
+   },
+   {
+    "name": "Neon Strings"
+   }
+  ],
+  "agenda": [
+   {
+    "time": "5:00 PM",
+    "title": "Gates open"
+   },
+   {
+    "time": "6:00 PM",
+    "title": "Battle of bands"
+   },
+   {
+    "time": "8:30 PM",
+    "title": "Headline DJ"
+   },
+   {
+    "time": "10:00 PM",
+    "title": "Prize night"
+   }
+  ]
+ },
+ {
+  "slug": "hackstorm",
+  "title": "HackStorm 24",
+  "category": "Hackathon",
+  "tagline": "24 hours. One idea. Build it.",
+  "description": "Teams of up to four design and ship a working prototype, with mentors through the night.",
+  "venue": "Innovation Block",
+  "city": "Prayagraj",
+  "organization": "Riverside College",
+  "starts_at": "2027-03-13T09:00:00+05:30",
+  "ends_at": "2027-03-14T11:00:00+05:30",
+  "fee": 199,
+  "capacity": 400,
+  "is_featured": false,
+  "prizes": [
+   {
+    "place": "First prize",
+    "amount": 75000
+   },
+   {
+    "place": "Second prize",
+    "amount": 40000
+   },
+   {
+    "place": "Third prize",
+    "amount": 20000
+   },
+   {
+    "place": "Best first-year team",
+    "amount": 10000
+   }
+  ],
+  "rules": [
+   "Teams of 2 to 4; every member registers.",
+   "All code must be written during the event.",
+   "Open-source libraries are allowed if credited.",
+   "Plagiarised projects are disqualified."
+  ],
+  "instructions": [
+   "Bring laptops, chargers and college ID.",
+   "Food and rest area are provided."
+  ],
+  "team": [
+   {
+    "name": "Dr. A. Rao",
+    "role": "Faculty coordinator"
+   },
+   {
+    "name": "Sana Ali",
+    "role": "Student lead"
+   },
+   {
+    "name": "Vikram Jain",
+    "role": "Tech support"
+   },
+   {
+    "name": "Priya Nair",
+    "role": "Judging desk"
+   }
+  ],
+  "lineup": [
+   {
+    "name": "Mentor Rao"
+   },
+   {
+    "name": "Mentor Ali"
+   },
+   {
+    "name": "Mentor Jain"
+   }
+  ],
+  "agenda": [
+   {
+    "time": "9:00 AM",
+    "title": "Check-in"
+   },
+   {
+    "time": "10:00 AM",
+    "title": "Hacking begins"
+   },
+   {
+    "time": "10:00 PM",
+    "title": "Mentor round"
+   },
+   {
+    "time": "9:00 AM",
+    "title": "Demos and results"
+   }
+  ]
+ },
+ {
+  "slug": "code-clash",
+  "title": "Code Clash",
+  "category": "Coding",
+  "tagline": "Solve fast. Debug faster.",
+  "description": "An individual coding competition with six problems, a live leaderboard and three hours on the clock.",
+  "venue": "Computer Lab 1",
+  "city": "Prayagraj",
+  "organization": "Campus Makers Club",
+  "starts_at": "2027-03-27T10:00:00+05:30",
+  "ends_at": "2027-03-27T13:30:00+05:30",
+  "fee": 0,
+  "capacity": 200,
+  "is_featured": false,
+  "prizes": [
+   {
+    "place": "First prize",
+    "amount": 30000
+   },
+   {
+    "place": "Second prize",
+    "amount": 15000
+   },
+   {
+    "place": "Third prize",
+    "amount": 8000
+   },
+   {
+    "place": "Best first-year coder",
+    "amount": 5000
+   }
+  ],
+  "rules": [
+   "Individual participation only.",
+   "C, C++, Java, Python and JavaScript are allowed.",
+   "Copying code or using AI assistants during the contest disqualifies you.",
+   "Ties are broken by total time."
+  ],
+  "instructions": [
+   "Bring your college ID.",
+   "Reach the lab 30 minutes early."
+  ],
+  "team": [
+   {
+    "name": "Priya Nair",
+    "role": "Contest lead"
+   },
+   {
+    "name": "Vikram Jain",
+    "role": "Problem setter"
+   },
+   {
+    "name": "Sana Ali",
+    "role": "Proctor"
+   }
+  ],
+  "lineup": [
+   {
+    "name": "Problem Setters"
+   },
+   {
+    "name": "Judge Panel"
+   },
+   {
+    "name": "Proctors"
+   }
+  ],
+  "agenda": [
+   {
+    "time": "10:00 AM",
+    "title": "Briefing"
+   },
+   {
+    "time": "10:15 AM",
+    "title": "Contest begins"
+   },
+   {
+    "time": "1:15 PM",
+    "title": "Results and prizes"
+   }
+  ]
+ }
+]

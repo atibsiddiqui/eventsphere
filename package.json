@@ -1,0 +1,44 @@
+{
+  "name": "eventsphere",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "check": "node scripts/check-supabase.mjs"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^6.0.1",
+    "@fontsource/bangers": "^6.0.1",
+    "@fontsource/fredoka": "^6.0.0",
+    "@fontsource/great-vibes": "^6.0.2",
+    "@fontsource/orbitron": "^6.0.0",
+    "@fontsource/pixelify-sans": "^6.0.0",
+    "@fontsource/russo-one": "^6.0.0",
+    "@fontsource/space-grotesk": "^6.0.1",
+    "@fontsource/tilt-neon": "^6.0.1",
+    "@fontsource/vt323": "^6.0.1",
+    "@fontsource/yatra-one": "^6.0.0",
+    "@supabase/supabase-js": "^2.121.0",
+    "jsqr": "^1.4.0",
+    "next": "^16.5.3",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3"
+  }
+}
